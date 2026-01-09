@@ -1,6 +1,7 @@
 fastapi
 uvicorn[standard]
 SQLAlchemy
+python-multipart
 psycopg2-binary
 Jinja2
 python-dotenv
